@@ -1,32 +1,18 @@
 {
   "data": [
     {
-      "statuses": [
-        "Element changed"
-      ],
-      "name": "editorial-actions",
-      "url": "",
-      "lib_mpath": "maryland-dsd/law-rdf|editorial-actions|",
-      "docs_changes": {
-        "Editor Action 2026-12-04": "Element added"
-      },
-      "colls_changes": {},
-      "title": "editorial-actions",
-      "ptag": "collection"
-    },
-    {
       "doc": "Code of Maryland Regulations",
-      "path": "13A|05|05",
+      "path": "10|34|32",
       "ptag": "container",
-      "cite": "13A.05.05",
+      "cite": "10.34.32",
       "statuses": [
         "Element changed"
       ],
-      "url": "/us/md/exec/comar/13A.05.05",
-      "doc_mpath": "Code of Maryland Regulations|13A|05|05|",
+      "url": "/us/md/exec/comar/10.34.32",
+      "doc_mpath": "Code of Maryland Regulations|10|34|32|",
       "lib_mpath": "maryland-dsd/law-rdf|",
       "reason": null,
-      "title": "Chapter 05 Programs of Pupil Services"
+      "title": "Chapter 32 Pharmacist Administration of Vaccinations"
     }
   ],
   "publication_name": "publication/2026-11-24",

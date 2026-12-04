@@ -51,15 +51,15 @@ Title 37 MARYLAND DEPARTMENT OF DISABILITIES
     <oll:hasChanges rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-12-04/us/md/exec/comar/_changes"/>
     <oll:isPartOfPublication rdf:resource="http://regs.maryland.gov/_publication/2026-11-24"/>
   </rdf:Description>
-  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-12-04/us/md/exec/comar/13A.05.05">
-    <oll:cite xml:lang="en">13A.05.05</oll:cite>
-    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|13A|05|05|</oll:documentMaterializedPath>
+  <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-12-04/us/md/exec/comar/10.34.32">
+    <oll:cite xml:lang="en">10.34.32</oll:cite>
+    <oll:documentMaterializedPath xml:lang="en">Code of Maryland Regulations|10|34|32|</oll:documentMaterializedPath>
     <oll:ptag xml:lang="en">container</oll:ptag>
     <oll:status xml:lang="en">Element changed</oll:status>
-    <oll:url xml:lang="en">/us/md/exec/comar/13A.05.05</oll:url>
+    <oll:url xml:lang="en">/us/md/exec/comar/10.34.32</oll:url>
   </rdf:Description>
   <rdf:Description rdf:about="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-12-04/us/md/exec/comar/_changes">
-    <rdf:_1 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-12-04/us/md/exec/comar/13A.05.05"/>
+    <rdf:_1 rdf:resource="http://regs.maryland.gov/_publication/2026-11-24/_date/2026-12-04/us/md/exec/comar/10.34.32"/>
     <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Bag"/>
   </rdf:Description>
 </rdf:RDF>
