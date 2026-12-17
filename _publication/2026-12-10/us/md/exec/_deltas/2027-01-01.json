@@ -1,0 +1,53 @@
+{
+  "data": [
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "08|02|11",
+      "ptag": "container",
+      "cite": "08.02.11",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/08.02.11",
+      "doc_mpath": "Code of Maryland Regulations|08|02|11|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": "Chapter 11 Fishing in Nontidal Waters"
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "08|02|11|.01",
+      "ptag": "section",
+      "cite": "08.02.11.01",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/08.02.11.01",
+      "doc_mpath": "Code of Maryland Regulations|08|02|11|.01|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".01 Trout Fishing and Management Areas."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "08|02|11|.03",
+      "ptag": "section",
+      "cite": "08.02.11.03",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/08.02.11.03",
+      "doc_mpath": "Code of Maryland Regulations|08|02|11|.03|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".03 Special Fisheries Management Areas."
+    }
+  ],
+  "publication_name": "publication/2026-12-10",
+  "codified_date": "2027-01-01",
+  "reasons": {
+    "Maryland Register, Volume 53, Issue 24": [
+      "applicable"
+    ]
+  }
+}
