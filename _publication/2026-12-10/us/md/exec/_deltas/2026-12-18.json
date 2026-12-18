@@ -1,0 +1,82 @@
+{
+  "data": [
+    {
+      "statuses": [
+        "Element changed"
+      ],
+      "name": "editorial-actions",
+      "url": "",
+      "lib_mpath": "maryland-dsd/law-rdf|editorial-actions|",
+      "docs_changes": {
+        "Editor Action 2026-12-18": "Element added"
+      },
+      "colls_changes": {},
+      "title": "editorial-actions",
+      "ptag": "collection"
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "26|08|02",
+      "ptag": "container",
+      "cite": "26.08.02",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/26.08.02",
+      "doc_mpath": "Code of Maryland Regulations|26|08|02|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": "Chapter 02 Water Quality"
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "26|08|02|.03-2",
+      "ptag": "section",
+      "cite": "26.08.02.03-2",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/26.08.02.03-2",
+      "doc_mpath": "Code of Maryland Regulations|26|08|02|.03-2|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".03-2 Numerical Criteria for Toxic Substances in Surface Waters."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "26|08|02|.04",
+      "ptag": "section",
+      "cite": "26.08.02.04",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/26.08.02.04",
+      "doc_mpath": "Code of Maryland Regulations|26|08|02|.04|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".04 Antidegradation Policy."
+    },
+    {
+      "doc": "Code of Maryland Regulations",
+      "path": "26|08|02|.08",
+      "ptag": "section",
+      "cite": "26.08.02.08",
+      "statuses": [
+        "Element changed"
+      ],
+      "url": "/us/md/exec/comar/26.08.02.08",
+      "doc_mpath": "Code of Maryland Regulations|26|08|02|.08|",
+      "lib_mpath": "maryland-dsd/law-rdf|",
+      "reason": null,
+      "title": ".08 Stream Segment Designations and Existing Uses."
+    }
+  ],
+  "publication_name": "publication/2026-12-10",
+  "codified_date": "2026-12-18",
+  "reasons": {
+    "Editor Action 2026-12-18": [
+      "created",
+      "effective"
+    ]
+  }
+}
