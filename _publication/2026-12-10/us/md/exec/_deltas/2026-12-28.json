@@ -1,0 +1,361 @@
+{
+  "data": [
+    {
+      "statuses": [
+        "Element changed"
+      ],
+      "name": "53",
+      "url": "/us/md/exec/register/53",
+      "lib_mpath": "maryland-dsd/law-rdf|us/md/exec/register|53|",
+      "docs_changes": {
+        "Maryland Register, Volume 53, Issue 26": "Element added"
+      },
+      "colls_changes": {},
+      "title": "Volume 53",
+      "ptag": "collection"
+    },
+    {
+      "doc": "Maryland Register, Volume 53, Issue 26",
+      "path": "",
+      "ptag": "document",
+      "cite": "",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/exec/register/53/26",
+      "doc_mpath": "Maryland Register, Volume 53, Issue 26|",
+      "lib_mpath": "maryland-dsd/law-rdf|us/md/exec/register|53|",
+      "reason": null,
+      "title": "Maryland Register, Volume 53, Issue 26"
+    },
+    {
+      "doc": "Maryland Register, Volume 53, Issue 26",
+      "path": "regulations",
+      "ptag": "container",
+      "cite": "",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/exec/register/53/26#regulations",
+      "doc_mpath": "Maryland Register, Volume 53, Issue 26|regulations|",
+      "lib_mpath": "maryland-dsd/law-rdf|us/md/exec/register|53|",
+      "reason": null,
+      "title": "None"
+    },
+    {
+      "doc": "Maryland Register, Volume 53, Issue 26",
+      "path": "regulations|emergency",
+      "ptag": "container",
+      "cite": "",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/exec/register/53/26#regulations/emergency",
+      "doc_mpath": "Maryland Register, Volume 53, Issue 26|regulations|emergency|",
+      "lib_mpath": "maryland-dsd/law-rdf|us/md/exec/register|53|",
+      "reason": null,
+      "title": "None"
+    },
+    {
+      "doc": "Maryland Register, Volume 53, Issue 26",
+      "path": "regulations|emergency|26-174-E",
+      "ptag": "container",
+      "cite": "26-174-E",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/exec/register/53/26#regulations/emergency/26-174-E",
+      "doc_mpath": "Maryland Register, Volume 53, Issue 26|regulations|emergency|26-174-E|",
+      "lib_mpath": "maryland-dsd/law-rdf|us/md/exec/register|53|",
+      "reason": null,
+      "title": "26-174-E"
+    },
+    {
+      "doc": "Maryland Register, Volume 53, Issue 26",
+      "path": "regulations|final",
+      "ptag": "container",
+      "cite": "",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/exec/register/53/26#regulations/final",
+      "doc_mpath": "Maryland Register, Volume 53, Issue 26|regulations|final|",
+      "lib_mpath": "maryland-dsd/law-rdf|us/md/exec/register|53|",
+      "reason": null,
+      "title": "None"
+    },
+    {
+      "doc": "Maryland Register, Volume 53, Issue 26",
+      "path": "regulations|final|26-119-F",
+      "ptag": "container",
+      "cite": "26-119-F",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/exec/register/53/26#regulations/final/26-119-F",
+      "doc_mpath": "Maryland Register, Volume 53, Issue 26|regulations|final|26-119-F|",
+      "lib_mpath": "maryland-dsd/law-rdf|us/md/exec/register|53|",
+      "reason": null,
+      "title": "26-119-F"
+    },
+    {
+      "doc": "Maryland Register, Volume 53, Issue 26",
+      "path": "regulations|final|26-122-F",
+      "ptag": "container",
+      "cite": "26-122-F",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/exec/register/53/26#regulations/final/26-122-F",
+      "doc_mpath": "Maryland Register, Volume 53, Issue 26|regulations|final|26-122-F|",
+      "lib_mpath": "maryland-dsd/law-rdf|us/md/exec/register|53|",
+      "reason": null,
+      "title": "26-122-F"
+    },
+    {
+      "doc": "Maryland Register, Volume 53, Issue 26",
+      "path": "regulations|final|26-125-F",
+      "ptag": "container",
+      "cite": "26-125-F",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/exec/register/53/26#regulations/final/26-125-F",
+      "doc_mpath": "Maryland Register, Volume 53, Issue 26|regulations|final|26-125-F|",
+      "lib_mpath": "maryland-dsd/law-rdf|us/md/exec/register|53|",
+      "reason": null,
+      "title": "26-125-F"
+    },
+    {
+      "doc": "Maryland Register, Volume 53, Issue 26",
+      "path": "regulations|final|26-142-F",
+      "ptag": "container",
+      "cite": "26-142-F",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/exec/register/53/26#regulations/final/26-142-F",
+      "doc_mpath": "Maryland Register, Volume 53, Issue 26|regulations|final|26-142-F|",
+      "lib_mpath": "maryland-dsd/law-rdf|us/md/exec/register|53|",
+      "reason": null,
+      "title": "26-142-F"
+    },
+    {
+      "doc": "Maryland Register, Volume 53, Issue 26",
+      "path": "regulations|final|26-144-F",
+      "ptag": "container",
+      "cite": "26-144-F",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/exec/register/53/26#regulations/final/26-144-F",
+      "doc_mpath": "Maryland Register, Volume 53, Issue 26|regulations|final|26-144-F|",
+      "lib_mpath": "maryland-dsd/law-rdf|us/md/exec/register|53|",
+      "reason": null,
+      "title": "26-144-F"
+    },
+    {
+      "doc": "Maryland Register, Volume 53, Issue 26",
+      "path": "regulations|final|26-149-F",
+      "ptag": "container",
+      "cite": "26-149-F",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/exec/register/53/26#regulations/final/26-149-F",
+      "doc_mpath": "Maryland Register, Volume 53, Issue 26|regulations|final|26-149-F|",
+      "lib_mpath": "maryland-dsd/law-rdf|us/md/exec/register|53|",
+      "reason": null,
+      "title": "26-149-F"
+    },
+    {
+      "doc": "Maryland Register, Volume 53, Issue 26",
+      "path": "regulations|final|26-151-F",
+      "ptag": "container",
+      "cite": "26-151-F",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/exec/register/53/26#regulations/final/26-151-F",
+      "doc_mpath": "Maryland Register, Volume 53, Issue 26|regulations|final|26-151-F|",
+      "lib_mpath": "maryland-dsd/law-rdf|us/md/exec/register|53|",
+      "reason": null,
+      "title": "26-151-F"
+    },
+    {
+      "doc": "Maryland Register, Volume 53, Issue 26",
+      "path": "regulations|final|26-154-F",
+      "ptag": "container",
+      "cite": "26-154-F",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/exec/register/53/26#regulations/final/26-154-F",
+      "doc_mpath": "Maryland Register, Volume 53, Issue 26|regulations|final|26-154-F|",
+      "lib_mpath": "maryland-dsd/law-rdf|us/md/exec/register|53|",
+      "reason": null,
+      "title": "26-154-F"
+    },
+    {
+      "doc": "Maryland Register, Volume 53, Issue 26",
+      "path": "regulations|final|26-159-F",
+      "ptag": "container",
+      "cite": "26-159-F",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/exec/register/53/26#regulations/final/26-159-F",
+      "doc_mpath": "Maryland Register, Volume 53, Issue 26|regulations|final|26-159-F|",
+      "lib_mpath": "maryland-dsd/law-rdf|us/md/exec/register|53|",
+      "reason": null,
+      "title": "26-159-F"
+    },
+    {
+      "doc": "Maryland Register, Volume 53, Issue 26",
+      "path": "regulations|final|26-161-F",
+      "ptag": "container",
+      "cite": "26-161-F",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/exec/register/53/26#regulations/final/26-161-F",
+      "doc_mpath": "Maryland Register, Volume 53, Issue 26|regulations|final|26-161-F|",
+      "lib_mpath": "maryland-dsd/law-rdf|us/md/exec/register|53|",
+      "reason": null,
+      "title": "26-161-F"
+    },
+    {
+      "doc": "Maryland Register, Volume 53, Issue 26",
+      "path": "regulations|final|26-163-F",
+      "ptag": "container",
+      "cite": "26-163-F",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/exec/register/53/26#regulations/final/26-163-F",
+      "doc_mpath": "Maryland Register, Volume 53, Issue 26|regulations|final|26-163-F|",
+      "lib_mpath": "maryland-dsd/law-rdf|us/md/exec/register|53|",
+      "reason": null,
+      "title": "26-163-F"
+    },
+    {
+      "doc": "Maryland Register, Volume 53, Issue 26",
+      "path": "regulations|final|26-164-F",
+      "ptag": "container",
+      "cite": "26-164-F",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/exec/register/53/26#regulations/final/26-164-F",
+      "doc_mpath": "Maryland Register, Volume 53, Issue 26|regulations|final|26-164-F|",
+      "lib_mpath": "maryland-dsd/law-rdf|us/md/exec/register|53|",
+      "reason": null,
+      "title": "26-164-F"
+    },
+    {
+      "doc": "Maryland Register, Volume 53, Issue 26",
+      "path": "regulations|final|26-165-F",
+      "ptag": "container",
+      "cite": "26-165-F",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/exec/register/53/26#regulations/final/26-165-F",
+      "doc_mpath": "Maryland Register, Volume 53, Issue 26|regulations|final|26-165-F|",
+      "lib_mpath": "maryland-dsd/law-rdf|us/md/exec/register|53|",
+      "reason": null,
+      "title": "26-165-F"
+    },
+    {
+      "doc": "Maryland Register, Volume 53, Issue 26",
+      "path": "regulations|final|26-172-F",
+      "ptag": "container",
+      "cite": "26-172-F",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/exec/register/53/26#regulations/final/26-172-F",
+      "doc_mpath": "Maryland Register, Volume 53, Issue 26|regulations|final|26-172-F|",
+      "lib_mpath": "maryland-dsd/law-rdf|us/md/exec/register|53|",
+      "reason": null,
+      "title": "26-172-F"
+    },
+    {
+      "doc": "Maryland Register, Volume 53, Issue 26",
+      "path": "regulations|final|26-177-F",
+      "ptag": "container",
+      "cite": "26-177-F",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/exec/register/53/26#regulations/final/26-177-F",
+      "doc_mpath": "Maryland Register, Volume 53, Issue 26|regulations|final|26-177-F|",
+      "lib_mpath": "maryland-dsd/law-rdf|us/md/exec/register|53|",
+      "reason": null,
+      "title": "26-177-F"
+    },
+    {
+      "doc": "Maryland Register, Volume 53, Issue 26",
+      "path": "regulations|final|26-181-F",
+      "ptag": "container",
+      "cite": "26-181-F",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/exec/register/53/26#regulations/final/26-181-F",
+      "doc_mpath": "Maryland Register, Volume 53, Issue 26|regulations|final|26-181-F|",
+      "lib_mpath": "maryland-dsd/law-rdf|us/md/exec/register|53|",
+      "reason": null,
+      "title": "26-181-F"
+    },
+    {
+      "doc": "Maryland Register, Volume 53, Issue 26",
+      "path": "regulations|final|26-185-F",
+      "ptag": "container",
+      "cite": "26-185-F",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/exec/register/53/26#regulations/final/26-185-F",
+      "doc_mpath": "Maryland Register, Volume 53, Issue 26|regulations|final|26-185-F|",
+      "lib_mpath": "maryland-dsd/law-rdf|us/md/exec/register|53|",
+      "reason": null,
+      "title": "26-185-F"
+    },
+    {
+      "doc": "Maryland Register, Volume 53, Issue 26",
+      "path": "regulations|final|26-191-F",
+      "ptag": "container",
+      "cite": "26-191-F",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/exec/register/53/26#regulations/final/26-191-F",
+      "doc_mpath": "Maryland Register, Volume 53, Issue 26|regulations|final|26-191-F|",
+      "lib_mpath": "maryland-dsd/law-rdf|us/md/exec/register|53|",
+      "reason": null,
+      "title": "26-191-F"
+    },
+    {
+      "doc": "Maryland Register, Volume 53, Issue 26",
+      "path": "regulations|final|26-192-F",
+      "ptag": "container",
+      "cite": "26-192-F",
+      "statuses": [
+        "Element added"
+      ],
+      "url": "/us/md/exec/register/53/26#regulations/final/26-192-F",
+      "doc_mpath": "Maryland Register, Volume 53, Issue 26|regulations|final|26-192-F|",
+      "lib_mpath": "maryland-dsd/law-rdf|us/md/exec/register|53|",
+      "reason": null,
+      "title": "26-192-F"
+    }
+  ],
+  "publication_name": "publication/2026-12-10",
+  "codified_date": "2026-12-28",
+  "reasons": {
+    "Maryland Register, Volume 53, Issue 26": [
+      "created"
+    ]
+  }
+}
